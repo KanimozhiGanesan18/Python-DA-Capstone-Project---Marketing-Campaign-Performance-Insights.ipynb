@@ -1,0 +1,2 @@
+# Python-DA-Capstone-Project---Marketing-Campaign-Performance-Insights.ipynb
+This project analyzes Social Media Engagement Analytics to identify content performance, user trends, engagement patterns, audience behavior. The project includes data cleaning, exploratory data analysis, statistical analysis, data wrangling, correlation analysis, and interactive visualizations using Pandas, NumPy, Matplotlib, Seaborn, and Plotly. 
